@@ -1,4 +1,5 @@
 # Lab 1: Software Failure Case Study
+ธารวิน ขวัญนุ้ย 674295039
 
 ## กรณีศึกษา Ariane 5
 
