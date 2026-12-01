@@ -1,2 +1,10 @@
-# Lab1
-Software Failure Case Study - Ariane 5
+# Lab 1: Software Failure Case Study
+
+## กรณีศึกษา Ariane 5
+
+จัดทำรายงานวิเคราะห์กรณีความล้มเหลว
+ของซอฟต์แวร์จริง
+
+## Google Docs
+
+[คลิกเพื่ออ่านรายงาน](https://docs.google.com/document/d/1q6RUn73d06PaolHLPuFOsXAo2eItz1edpuFjKUzP3EY/edit?usp=sharing)
